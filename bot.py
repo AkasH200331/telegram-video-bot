@@ -12,7 +12,7 @@ AD_LINKS = [
 
 CHANNEL_ID = 1003412245652  # ඔයාගේ Channel ID
 VIDEO_MESSAGE_ID = 3      # Video Message ID  
-REQUIRED_CLICKS = 3
+REQUIRED_CLICKS = 1
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     context.user_data['clicks'] = 0
