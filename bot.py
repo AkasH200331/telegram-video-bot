@@ -10,8 +10,8 @@ AD_LINKS = [
     "https://www.effectivecpmnetwork.com/vjn9tcma8s?key=824e2a526e95b389f6e588de40df789a"
 ]
 
-CHANNEL_ID = -100xxxxxxxxxx  # ඔයාගේ Channel ID
-VIDEO_MESSAGE_ID = 123       # Video Message ID  
+CHANNEL_ID = 1003412245652  # ඔයාගේ Channel ID
+VIDEO_MESSAGE_ID = 3      # Video Message ID  
 REQUIRED_CLICKS = 3
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
